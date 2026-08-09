@@ -1,6 +1,6 @@
 This is a personal account where I upload Minecraft mods simply to play with friends.
 
-그저 친구들과 단순히 놀 모드를 업로드를 하는 개인적인 계정입니다.
+그저 친구들과 단순히 놀 모드와 플러그인을 업로드를 하는 개인적인 계정입니다.
 
 <!--
 **s2ovv/s2ovv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
