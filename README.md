@@ -1,4 +1,4 @@
-This is a personal account where I upload Minecraft mods simply to play with friends.
+This is a personal account where I upload Minecraft mods and plugins simply to play with friends.
 
 그저 친구들과 단순히 놀 모드와 플러그인을 업로드를 하는 개인적인 계정입니다.
 
